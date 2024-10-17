@@ -1,0 +1,1 @@
+This is the page where we record when we pull the data from the National Student Clearinghouse, and when it is loaded into Edify.
